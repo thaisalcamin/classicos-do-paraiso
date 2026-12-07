@@ -1,1 +1,19 @@
-{"name":"Clássicos do Paraíso","short_name":"Clássicos","start_url":"./","scope":"./","display":"standalone","background_color":"#38251d","theme_color":"#642c35","lang":"pt-BR"}
+{
+  "name": "Clássicos do Paraíso",
+  "short_name": "Clássicos",
+  "start_url": "./?modo=exposicao",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#38251d",
+  "theme_color": "#642c35",
+  "lang": "pt-BR",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "boi.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
