@@ -1,6 +1,6 @@
 {
-  "name": "Clássicos do Paraíso",
-  "short_name": "Clássicos",
+  "name": "Sucessos do Paraíso",
+  "short_name":"Sucessos",
   "start_url": "./?modo=exposicao",
   "scope": "./",
   "display": "fullscreen",
